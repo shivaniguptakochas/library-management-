@@ -367,13 +367,20 @@ def render_page(active_tab, msg="", ok=True, query_params=None):
   .team-bar {{ display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }}
   .member-pill {{ background: var(--card); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12px; color: var(--text); }}
   .member-pill span {{ color: var(--accent); font-weight: 600; }}
+  .header-row {{ display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }}
+  .dl-btn {{ background: var(--accent); color: #020617; text-decoration: none; padding: 7px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; white-space: nowrap; }}
   pre {{ background: #0f172a; border: 1px solid var(--border); border-radius: 8px; padding: 14px; overflow-x: auto; font-size: 13px; line-height: 1.45; }}
 </style>
 </head>
 <body>
   <header>
-    <h1>Smart Library Management &amp; Recommendation System</h1>
-    <p>Loan period: {utils.LOAN_DAYS} days | Fine: Rs. {utils.FINE_PER_DAY}/day | Max {utils.MAX_BOOKS_PER_MEMBER} books per member</p>
+    <div class="header-row">
+      <div>
+        <h1>Smart Library Management &amp; Recommendation System</h1>
+        <p>Loan period: {utils.LOAN_DAYS} days | Fine: Rs. {utils.FINE_PER_DAY}/day | Max {utils.MAX_BOOKS_PER_MEMBER} books per member</p>
+      </div>
+      <a class="dl-btn" href="/download/all_code.txt">Download All Code + README (.txt)</a>
+    </div>
     <div class="team-bar">
       <div class="member-pill"><span>MEM 1:</span> YASH PRATAP SINGH (S26CSEU3410)</div>
       <div class="member-pill"><span>MEM 2:</span> ANSHU PRIYA (S26CSEU3620)</div>
@@ -391,9 +398,42 @@ def render_page(active_tab, msg="", ok=True, query_params=None):
 </html>"""
 
 
+ALL_CODE_FILES = (
+    "README.txt", "main.py", "utils.py", "books.py", "members.py",
+    "transactions.py", "analytics.py", "web_app.py", "tests/test_library.py",
+    "data/books.csv", "data/members.csv", "data/transactions.csv",
+    "render.yaml", "requirements.txt",
+)
+
+
+def build_all_code_text():
+    parts = [
+        "SMART LIBRARY MANAGEMENT AND RECOMMENDATION SYSTEM - ALL CODE",
+        "=" * 72,
+        "",
+    ]
+    for rel in ALL_CODE_FILES:
+        path = os.path.join(utils.BASE_DIR, rel)
+        if not os.path.exists(path):
+            continue
+        with open(path, "r", encoding="utf-8") as f:
+            content = f.read().rstrip()
+        parts.extend(["=" * 72, f"FILE: {rel}", "=" * 72, content, ""])
+    return "\n".join(parts) + "\n"
+
+
 class LibraryHandler(BaseHTTPRequestHandler):
     def do_GET(self):
         parsed = urlparse(self.path)
+        if parsed.path == "/download/all_code.txt":
+            body = build_all_code_text().encode("utf-8")
+            self.send_response(200)
+            self.send_header("Content-Type", "text/plain; charset=utf-8")
+            self.send_header("Content-Disposition", 'attachment; filename="library_project_all_code.txt"')
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+            return
         if parsed.path != "/":
             self.send_error(404, "Not Found")
             return
