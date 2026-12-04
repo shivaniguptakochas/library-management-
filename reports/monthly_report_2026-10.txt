@@ -1,0 +1,42 @@
+========================================================
+LIBRARY MONTHLY REPORT - 2026-10
+Generated on: 2026-12-04
+========================================================
+
+LIBRARY SUMMARY
+  Book titles registered : 15
+  Total copies           : 36
+  Registered members     : 6
+
+ACTIVITY IN THIS MONTH
+  Books issued           : 6
+  Books returned         : 2
+  Fines collected        : Rs. 0
+
+TOP BOOKS THIS MONTH
+  1. Python Crash Course (B001) - 1 time(s)
+  2. Introduction to Algorithms (B002) - 1 time(s)
+  3. Clean Code (B003) - 1 time(s)
+  4. Automate the Boring Stuff with Python (B004) - 1 time(s)
+  5. The Alchemist (B005) - 1 time(s)
+
+MOST ACTIVE MEMBERS THIS MONTH
+  1. Aarav Sharma (M001) - 2 book(s)
+  2. Diya Verma (M002) - 1 book(s)
+  3. Ishita Singh (M004) - 1 book(s)
+
+GENRE-WISE ISSUES THIS MONTH
+  Programming: 4
+  Biography: 1
+  Fiction: 1
+
+CURRENTLY OVERDUE BOOKS (as of 2026-12-04)
+  1984 - Ishita Singh (M004), due 2026-10-09, 56 day(s) overdue, fine so far Rs. 112
+  Introduction to Algorithms - Kabir Mehta (M005), due 2026-10-15, 50 day(s) overdue, fine so far Rs. 100
+  Python Crash Course - Aarav Sharma (M001), due 2026-10-16, 49 day(s) overdue, fine so far Rs. 98
+  The Alchemist - Ananya Rawat (M006), due 2026-10-19, 46 day(s) overdue, fine so far Rs. 92
+  Automate the Boring Stuff with Python - Diya Verma (M002), due 2026-10-20, 45 day(s) overdue, fine so far Rs. 90
+  Wings of Fire - Ishita Singh (M004), due 2026-10-22, 43 day(s) overdue, fine so far Rs. 86
+  Clean Code - Aarav Sharma (M001), due 2026-10-24, 41 day(s) overdue, fine so far Rs. 82
+
+========================================================

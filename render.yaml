@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: smart-library-management
+    runtime: python
+    plan: free
+    buildCommand: python3 --version
+    startCommand: python3 web_app.py

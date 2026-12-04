@@ -1,0 +1,16 @@
+book_id,title,author,genre,total_copies,available_copies
+B001,Python Crash Course,Eric Matthes,Programming,3,2
+B002,Introduction to Algorithms,Thomas H. Cormen,Programming,2,1
+B003,Clean Code,Robert C. Martin,Programming,2,1
+B004,Automate the Boring Stuff with Python,Al Sweigart,Programming,3,2
+B005,The Alchemist,Paulo Coelho,Fiction,3,2
+B006,To Kill a Mockingbird,Harper Lee,Fiction,2,2
+B007,1984,George Orwell,Fiction,3,2
+B008,A Brief History of Time,Stephen Hawking,Science,2,2
+B009,Cosmos,Carl Sagan,Science,2,2
+B010,Sapiens,Yuval Noah Harari,History,3,3
+B011,India After Gandhi,Ramachandra Guha,History,2,2
+B012,Atomic Habits,James Clear,Self-Help,3,3
+B013,Wings of Fire,A. P. J. Abdul Kalam,Biography,3,2
+B014,Discrete Mathematics,Kenneth H. Rosen,Mathematics,2,2
+B015,Concrete Mathematics,Ronald Graham,Mathematics,1,1
