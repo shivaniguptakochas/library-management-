@@ -382,11 +382,11 @@ def render_page(active_tab, msg="", ok=True, query_params=None):
       <a class="dl-btn" href="/download/all_code.txt">Download All Code + README (.txt)</a>
     </div>
     <div class="team-bar">
-      <div class="member-pill"><span>MEM 1:</span> YASH PRATAP SINGH (S26CSEU3410)</div>
-      <div class="member-pill"><span>MEM 2:</span> ANSHU PRIYA (S26CSEU3620)</div>
-      <div class="member-pill"><span>MEM 3:</span> GARV RAWAT (S26CSEU3413)</div>
-      <div class="member-pill"><span>MEM 4:</span> AYUSH PARIHAR (S26CSEU3414)</div>
-      <div class="member-pill"><span>MEM 5:</span> TANISHK (S26CSEU3464)</div>
+      <div class="member-pill"><span>MEM 1:</span> AVOY KUMAR SINGH (S26CSEU3139)</div>
+      <div class="member-pill"><span>MEM 2:</span> HANNU KUMAR GUPTA (S26CSEU3130)</div>
+      <div class="member-pill"><span>MEM 3:</span> ANAND BASAPPA JAINAPUR (S26CSEU3140)</div>
+      <div class="member-pill"><span>MEM 4:</span> SHOURYA GUPTA (S26CSEU3134)</div>
+      <div class="member-pill"><span>MEM 5:</span> SAMIR KUMAR (S26CSEU3117)</div>
     </div>
   </header>
   <nav>{nav_html}</nav>

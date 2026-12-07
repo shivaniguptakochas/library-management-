@@ -3,11 +3,11 @@ Course: Computational Thinking and Programming (2026CSAE100)
 Language: Python 3 (only the standard library is required)
 
 TEAM MEMBERS
-    1. YASH PRATAP SINGH - S26CSEU3410
-    2. ANSHU PRIYA       - S26CSEU3620
-    3. GARV RAWAT        - S26CSEU3413
-    4. AYUSH PARIHAR     - S26CSEU3414
-    5. TANISHK           - S26CSEU3464
+    1. AVOY KUMAR SINGH       - S26CSEU3139
+    2. HANNU KUMAR GUPTA      - S26CSEU3130
+    3. ANAND BASAPPA JAINAPUR - S26CSEU3140
+    4. SHOURYA GUPTA          - S26CSEU3134
+    5. SAMIR KUMAR            - S26CSEU3117
 
 HOW TO RUN
     python main.py
